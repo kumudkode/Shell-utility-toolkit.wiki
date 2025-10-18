@@ -192,8 +192,6 @@ chmod +x toolkit.sh utils/*.sh tests/*.sh
 
 * Linux / macOS / WSL
 * Bash 4.0+
-* `timeout` command
-
 ---
 
 ## Scripts_Overview
